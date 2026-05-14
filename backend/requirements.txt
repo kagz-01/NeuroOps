@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+langchain
+langchain-anthropic
+langchain-openai
+langchain-community
+langgraph
+pydantic
+python-dotenv
+chromadb
+redis
+websockets
+sqlalchemy
+psycopg2-binary
